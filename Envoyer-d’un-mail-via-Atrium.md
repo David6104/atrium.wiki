@@ -6,7 +6,7 @@
   ![text](power-2.jfif)
   
   3. Verifier que le cable RJ45 est branché.
-  
+  ![rj45](https://www.123elec.com/media/wysiwyg/Dossiers/fils-cables-gaines/cable-rj45-ethernet.jpg)
   ![text](rj45-1.jfif)
 
 ## Etape 2 : Se connecter a l'ordianteur
