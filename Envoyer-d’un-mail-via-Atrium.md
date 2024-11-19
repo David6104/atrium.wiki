@@ -3,9 +3,10 @@
   1. Verifiez que l'odinateur est branché a la prise courant.
   2. Appuyer sur le bouton power.
   
-  ![text](power-2.jfif)
+  ![text](power-2.jfif)![bouton power](https://www.01net.com/app/uploads/2020/10/MEA-bouton-power.jpg)
   
   3. Verifier que le cable RJ45 est branché.
+
   ![rj45](https://www.123elec.com/media/wysiwyg/Dossiers/fils-cables-gaines/cable-rj45-ethernet.jpg)
   ![text](rj45-1.jfif)
 
