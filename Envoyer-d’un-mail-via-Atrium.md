@@ -46,5 +46,5 @@
 
 ![alt text](<contenenu msg-1.PNG>)
 
-5. Enfin cliqer sur "Envoyer" pour envoyer votre mail.
+5. Enfin cliquer sur "Envoyer" pour envoyer votre mail.
     
