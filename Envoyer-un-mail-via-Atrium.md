@@ -1,4 +1,4 @@
-# Envoyer d’un mail via Atrium 
+# Envoyer un mail via Atrium 
 ## Etape 1 : Allumer l'odinateur
   1. Verifiez que l'odinateur est branché a la prise courant.
   2. Appuyer sur le bouton power.
