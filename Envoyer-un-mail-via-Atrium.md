@@ -1,17 +1,17 @@
 # Envoyer un mail via Atrium 
-## Etape 1 : Allumer l'odinateur
-  1. Verifiez que l'odinateur est branché a la prise courant.
+## Etape 1 : Allumer l'ordinateur
+  1. Vérifier que l'ordinateur est branché a la prise courant.
   2. Appuyer sur le bouton power.
   
   ![bouton power](https://www.01net.com/app/uploads/2020/10/MEA-bouton-power.jpg)
   
-  3. Verifier que le cable RJ45 est branché.
+  3. Vérifier que le câble RJ45 est branché.
 
   ![rj45](https://www.123elec.com/media/wysiwyg/Dossiers/fils-cables-gaines/cable-rj45-ethernet.jpg)
   
 
-## Etape 2 : Se connecter a l'ordianteur
-1. utiliser les identifiant fournis pour se conncecter.
+## Etape 2 : Se connecter a l'ordinateur
+1. utiliser les identifiant fournis pour se connecter.
 
 ## Etape 3 : Accéder à un navigateur web
 1. Appuyer sur la touche clavier "Windows":
@@ -26,15 +26,15 @@
 
 ![barre de recherche](https://github.com/user-attachments/assets/8aba63ba-e27e-4fc2-b219-4cec89df10e3)
 
-2. Cliquez sur le premier lien
+2. Cliquer sur le premier lien
 
-## Etape 5 : Acceder a la messagerie
+## Etape 5 : Accéder a la messagerie
 1. Cliquer sur "ouvrir une session"
 
 ![ouvrir session](https://github.com/user-attachments/assets/cee9e03a-e7c4-436f-b376-00568514cc88)
 
 
-2. Rensiegnez vos indentifiants
+2. Renseignez vos identifiants
 
 3. cliquer sur "messagerie"
 
@@ -42,9 +42,9 @@
 
 ## Etape 6 : Envoyer un mail
 1. Cliquer sur "nouveau message"
-2. cliqer sur "à..." pour selectionner un ou les destinataire(s)
+2. cliquer sur "à..." pour sélectionner un ou les destinataire(s)
 3. la case objet permet d'ajouter un titre au message.
-4. la case si dessous vous permet d'ecrire le contenu du mail
+4. la case si dessous vous permet d'écrire le contenu du mail
 
 ![contenu](https://github.com/user-attachments/assets/dab0bbdb-52b1-442a-bf51-202096cd9391)
 
